@@ -250,9 +250,6 @@ section:target { scroll-margin-top: 64px; }
 }
 .cta:hover { background: color-mix(in srgb, var(--accent) 86%, black); transform: translateY(-1px); }
 .cta:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
-.cta-quiet { color: var(--accent); background: transparent; border: 1px solid var(--accent); margin-left: 10px; padding: 11px 19px; }
-.cta-quiet:hover { color: var(--paper); background: var(--accent); }
-
 /* ---------- footer ---------- */
 
 footer { margin-top: 72px; border-top: 1px solid var(--rule); }

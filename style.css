@@ -125,6 +125,17 @@ h1 {
   padding: 4px 9px; border-radius: 2px;
 }
 
+.status {
+  max-width: 62ch; font-size: 16.5px; line-height: 1.5;
+  background: var(--accent-soft);
+  border-left: 2px solid var(--accent);
+  padding: 10px 14px; margin-bottom: 24px;
+}
+.status span {
+  font-family: var(--mono); font-size: 10.5px; letter-spacing: .12em;
+  text-transform: uppercase; color: var(--accent); margin-right: 10px;
+}
+
 .hero-links { display: flex; flex-wrap: wrap; gap: 6px 20px; padding-bottom: 8px; }
 .hero-links a { font-family: var(--mono); font-size: 12.5px; letter-spacing: .04em; }
 
@@ -133,9 +144,10 @@ h1 {
   to   { opacity: 1; transform: translateY(0); }
 }
 .hero .kicker, .hero h1, .hero .hero-meta, .hero .hero-photo,
-.hero .thesis, .hero .lede, .hero .focus, .hero .hero-links, .hero .affil {
+.hero .thesis, .hero .lede, .hero .status, .hero .focus, .hero .hero-links, .hero .affil {
   animation: rise .5s ease both;
 }
+.hero .status { animation-delay: .28s; }
 .hero h1 { animation-delay: .05s; }
 .hero .hero-meta { animation-delay: .1s; }
 .hero .hero-photo { animation-delay: .1s; }
@@ -164,6 +176,20 @@ section:target { scroll-margin-top: 64px; }
   white-space: nowrap;
 }
 .sec-label::after { content: ""; height: 1px; background: var(--rule); flex: 1; }
+
+.sub-label {
+  font-family: var(--mono); font-size: 11px; font-weight: 500;
+  letter-spacing: .14em; text-transform: uppercase; color: var(--accent);
+  margin: 34px 0 6px;
+}
+.sub-label:first-of-type { margin-top: 0; }
+.sub-label:target { scroll-margin-top: 64px; }
+
+.after-log { font-size: 15.5px; color: var(--muted); margin-top: 14px; }
+
+.news .row { padding: 10px 0; }
+#papers .entry { padding-bottom: 12px; }
+#papers .e-desc { font-size: 15px; margin-top: 3px; }
 
 .prose { max-width: 62ch; margin-bottom: 10px; }
 .prose p + p { margin-top: 14px; }
@@ -224,6 +250,8 @@ section:target { scroll-margin-top: 64px; }
 }
 .cta:hover { background: color-mix(in srgb, var(--accent) 86%, black); transform: translateY(-1px); }
 .cta:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.cta-quiet { color: var(--accent); background: transparent; border: 1px solid var(--accent); margin-left: 10px; padding: 11px 19px; }
+.cta-quiet:hover { color: var(--paper); background: var(--accent); }
 
 /* ---------- footer ---------- */
 

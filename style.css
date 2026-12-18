@@ -192,6 +192,15 @@ section:target { scroll-margin-top: 64px; }
 #papers .e-desc { font-size: 15px; margin-top: 3px; }
 
 .prose { max-width: 62ch; margin-bottom: 10px; }
+
+.astro {
+  font-style: italic; font-weight: 600; font-size: 1.08em;
+  color: #B4531B;
+  background: linear-gradient(90deg, #C2541A 0%, #A8327A 55%, #4B3BA8 100%);
+  -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+@media print { .astro { -webkit-text-fill-color: currentColor; color: #000; background: none; } }
 .prose p + p { margin-top: 14px; }
 
 /* ---------- the log: date rail + entries ---------- */
